@@ -1,7 +1,5 @@
 'use strict';
 
-const db = require('../db');
-
 exports.getList = (req, res, next) => {
     res.status(200).send({
         message: 'Lista de pedidos',
